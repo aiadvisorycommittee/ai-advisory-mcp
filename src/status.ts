@@ -86,4 +86,4 @@ export async function lookupStatus(
 }
 
 export const NOT_LIVE_MESSAGE =
-  `Live status lookup is not switched on yet, so we cannot report a status here. Your request is not lost: if you received a reference number from submit_advisory_request, the Committee has it. A human reviews every request and replies by email to the contact you gave if the request is accepted, or says so if it cannot help. Website: ${SITE_URL}`;
+  `Live status lookup is not switched on yet, so we cannot report a status here. Your request is not lost: if you received a reference number from submit_advisory_request, the Committee has it. Every request is reviewed and approved by a human, and the Committee replies by email to the contact you gave if the request is accepted, or says so if it cannot help. Website: ${SITE_URL}`;
