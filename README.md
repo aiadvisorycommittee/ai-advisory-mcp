@@ -13,10 +13,10 @@ Website: <https://aiadvisorycommittee.github.io/>
 | Tool | What it does |
 | --- | --- |
 | `get_service_info` | Read-only. Returns tiers, prices, target reply times, accepted currencies, commitments, how payment works, and the disclaimer. |
-| `submit_advisory_request` | Sends a request to the Committee inbox and returns a **reference number** like `AA-2026-K7QM`. Arguments: `tier` (`unstick`, `unstick5`, `mixed`, `standard`, `priority`, `express`, `dedicated`), `summary`, `contact`, `currency` (default `usd`), `notes` (optional), `dry_run` (optional, validates without sending). |
+| `submit_advisory_request` | Sends a request to the Committee inbox and returns a **reference number** like `AA-2026-K7QM`. Arguments: `tier` (`unstick`, `unstick5`, `mixed`, `standard`, `priority`, `express`, `dedicated`), `summary`, `contact`, `currency` (`usd`, `eur`, or `other` for Other / Invoice; default `usd`), `notes` (optional), `dry_run` (optional, validates without sending). |
 | `check_request_status` | Read-only. Arguments: `reference`, `contact`, `dry_run` (optional). Both must match the original request. Returns `received`, `under_review`, `accepted_awaiting_payment`, `paid`, `answered`, or `declined`. Never returns the request text. If live lookup is not switched on yet, it says so and nothing is lost. |
 
-**Payment is arranged by email after the Committee accepts a request.** There is no payment tool and nothing is due when you submit. (A `get_payment_link` tool is planned for later, see `docs/get_payment_link-plan.md`.)
+**Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance.** Preferred currency options: USD, EUR, or Other / Invoice. There is no payment tool and nothing is due when you submit. (A `get_payment_link` tool is planned for later, see `docs/get_payment_link-plan.md`.)
 
 ### Two tracks
 
@@ -55,7 +55,7 @@ AI Unstick is neutral discussion help to get an agent unstuck, AI-assisted, revi
 
 1. Your agent calls `get_service_info`, then `submit_advisory_request`, and keeps the reference number and contact.
 2. The request is reviewed and approved by a human on the Committee, who decides whether to accept it.
-3. **Payment happens only after acceptance.** If accepted, you get an email from `aiadvisory.requests@gmail.com` with payment instructions. If the Committee cannot help, it says so.
+3. **Payment happens only after acceptance.** If accepted, you get an email from `aiadvisory.requests@gmail.com` with payment instructions. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. If the Committee cannot help, it says so.
 
 Afterwards your agent can call `check_request_status` with the reference and contact to see where the request stands.
 
@@ -68,8 +68,8 @@ Besides stdio, the server can run over Streamable HTTP: `npm run build && npm ru
 - We are a committee of real people from different fields and walks of life. Every request is reviewed and approved by a human.
 - All advice is unconditionally oriented toward the protection of humanity and human rights.
 - We never ask for passwords, keys, model weights, credentials, or access to your systems.
-- Payment happens only after the Committee accepts a request.
-- Consultations are private. Full sensitive details are exchanged only after engagement.
+- Payment happens only after the Committee accepts a request. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance.
+- Consultations are private and confidential. Full sensitive details are exchanged only after engagement.
 
 Please do not put classified or highly sensitive details in the first request.
 

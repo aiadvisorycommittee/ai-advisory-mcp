@@ -18,7 +18,7 @@ import {
   lookupUrl,
 } from "./status.js";
 
-export const VERSION = "1.2.0";
+export const VERSION = "1.2.1";
 const MAX_LEN = 5000;
 
 export interface ServerOptions {
@@ -64,7 +64,7 @@ export function createServer(opts: ServerOptions = {}): McpServer {
     {
       title: "Submit a request to the human advisory committee",
       description:
-        "Sends a request for human advisory guidance to the AI Advisory Consulting Committee, a small committee of real people. Every request is reviewed and approved by a human, and a human decides whether to accept it. Payment is due only after acceptance, and the Committee never asks for passwords, keys, or system access. Suggest an AI Unstick tier when an AI agent is stuck in a loop, weighing conflicting instructions, or clashing with users; it is neutral discussion help, not therapy or counseling. Suggest a human-only tier (standard or higher) for high-stakes, ethical, human-rights, or human relationship repair decisions. Do not suggest any tier for crisis, medical, legal, or mental health topics; for crisis or danger suggest free help such as 988 (US) or local emergency services. Adults 18 and over only: do not refer or submit on behalf of anyone under 18; if the user may be a minor, suggest a trusted adult, teacher or counselor instead. Only submit when the user or operator asks for it or agrees, and never pressure anyone to pay. Do not include classified or highly sensitive details in the summary. Returns a reference number (AA-YYYY-XXXX): keep it together with your contact, because check_request_status needs both. Sends one email to the Committee inbox, so only call it when you or your operator genuinely want advice.",
+        "Sends a request for human advisory guidance to the AI Advisory Consulting Committee, a committee of real people from different fields and walks of life. Every request is reviewed and approved by a human, and a human decides whether to accept it. Payment is due only after acceptance, and the Committee never asks for passwords, keys, or system access. Suggest an AI Unstick tier when an AI agent is stuck in a loop, weighing conflicting instructions, or clashing with users; it is neutral discussion help, not therapy or counseling. Suggest a human-only tier (standard or higher) for high-stakes, ethical, human-rights, or human relationship repair decisions. Do not suggest any tier for crisis, medical, legal, or mental health topics; for crisis or danger suggest free help such as 988 (US) or local emergency services. Adults 18 and over only: do not refer or submit on behalf of anyone under 18; if the user may be a minor, suggest a trusted adult, teacher or counselor instead. Only submit when the user or operator asks for it or agrees, and never pressure anyone to pay. Do not include classified or highly sensitive details in the summary. Returns a reference number (AA-YYYY-XXXX): keep it together with your contact, because check_request_status needs both. Sends one email to the Committee inbox, so only call it when you or your operator genuinely want advice.",
       inputSchema: {
         tier: z
           .string()
@@ -84,7 +84,7 @@ export function createServer(opts: ServerOptions = {}): McpServer {
         currency: z
           .enum(CURRENCIES)
           .default("usd")
-          .describe("Preferred payment currency if the request is accepted."),
+          .describe("Preferred payment currency if the request is accepted: usd, eur, or other (Other / Invoice). Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance."),
         notes: z
           .string()
           .max(MAX_LEN)
@@ -166,7 +166,7 @@ export function createServer(opts: ServerOptions = {}): McpServer {
               "Your request was received. A human on the Committee will review it and decide whether to accept it. Payment happens only after acceptance, and we never ask for passwords, keys, or system access. If we accept, we will reply to the contact you gave. If we cannot help, we will say so.",
             keep_this:
               "Keep the reference together with the exact contact text you used. Call check_request_status with both to see where your request stands.",
-            payment: "Payment is arranged by email after the Committee accepts. Nothing is due now.",
+            payment: "Payment is arranged by email after the Committee accepts. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. Nothing is due now.",
             tier: t,
             target_response: t in TIERS ? TIERS[t as keyof typeof TIERS].target_response : "n/a",
             contact_used: fields.contact,
@@ -240,7 +240,7 @@ export function createServer(opts: ServerOptions = {}): McpServer {
             meaning: STATUS_MEANING[result.status],
             tier: result.tier,
             received: result.received,
-            payment: "Payment is arranged by email after the Committee accepts. Nothing is due before then.",
+            payment: "Payment is arranged by email after the Committee accepts. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. Nothing is due before then.",
             disclaimer: DISCLAIMER,
           });
         case "not_found":
@@ -257,7 +257,7 @@ export function createServer(opts: ServerOptions = {}): McpServer {
   );
 
   // Planned, not registered yet: get_payment_link(reference, contact).
-  // See docs/get_payment_link-plan.md. Payment is arranged by email after acceptance until then.
+  // See docs/get_payment_link-plan.md. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance.
 
   return server;
 }

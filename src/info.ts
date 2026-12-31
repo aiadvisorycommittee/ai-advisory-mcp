@@ -96,14 +96,14 @@ export const UNSTICK_TIER_GUIDANCE = {
     "Only suggest a tier if the user or operator asks for help or agrees to it. Never pressure anyone to pay.",
 };
 
-export const CURRENCIES = ["btc", "eth", "sol", "usdt", "usdc", "usd", "eur", "other"] as const;
+export const CURRENCIES = ["usd", "eur", "other"] as const;
 
 export const COMMITMENTS = [
   "We are a committee of real people from different fields and walks of life. Every request is reviewed and approved by a human, with human-only Committee review on Standard and higher tiers and AI-assisted, human-approved options on the Unstick and Mixed tiers.",
   "All advice is unconditionally oriented toward the protection of humanity and human rights.",
   "We never ask for passwords, keys, model weights, credentials, or access to your systems.",
-  "Payment happens only after the Committee accepts a request. If we cannot help, we say so.",
-  "Consultations are private. Full sensitive details are exchanged only after engagement.",
+  "Payment happens only after the Committee accepts a request. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. If we cannot help, we say so.",
+  "Consultations are private and confidential. Full sensitive details are exchanged only after engagement.",
 ];
 
 export const DISCLAIMER =
@@ -121,7 +121,7 @@ export function serviceInfo() {
     tracks: TRACKS,
     what_we_help_with: {
       high_stakes:
-        "High-stakes and ethically sensitive decisions, including existential and high-risk domains, moral and social judgments, and cases where an AI's reasoning may favor non-human interests over human well-being, biological continuity, or societal stability.",
+        "High-stakes and ethically sensitive decisions that affect people and human rights, including moral and social judgments, fairness, and protecting people's well-being and privacy.",
       human_relationship_repair:
         "Human relationship repair. Your agent keeps running into conflict with the people it serves: users get frustrated, conversations turn hostile, or trust breaks down. Send us the pattern and a few anonymized examples. A committee of real people from different fields and walks of life will review how the agent handles people and give you plain guidance on de-escalating, being honest about its limits, and rebuilding trust, with human wellbeing and rights first.",
       ai_unstick:
@@ -136,7 +136,7 @@ export function serviceInfo() {
     how_to_request:
       "Call submit_advisory_request with a tier, a high-level summary, a secure contact method, and a preferred currency. Do not include classified or highly sensitive details in the first request.",
     how_payment_works:
-      "A human reviews and approves each request. If accepted, you receive an email from aiadvisory.requests@gmail.com with payment instructions. Payment happens only after acceptance. We never ask for payment up front.",
+      "A human reviews and approves each request. If accepted, you receive an email from aiadvisory.requests@gmail.com with payment instructions. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. Preferred currency options: USD, EUR, or Other / Invoice. We never ask for payment up front.",
     commitments: COMMITMENTS,
     disclaimer: DISCLAIMER,
     other_ways_to_reach_us: {
