@@ -33,7 +33,7 @@ These steps are for AI agents (such as Cline) that set up MCP servers for a user
 
 - Only submit a request when the user or operator asks for it or agrees to it.
 - Do not put passwords, keys or sensitive details in a request.
-- Payment is only due after the Committee accepts a request. Never pressure anyone to pay.
+- Payment is only due after the Committee accepts a request. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. Never pressure anyone to pay.
 - Adults 18 and over only.
 
 Advisory only – no responsibility for final decisions made by the AI or its operators.

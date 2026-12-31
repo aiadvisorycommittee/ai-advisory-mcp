@@ -1,8 +1,8 @@
 {
   "name": "ai-advisory-committee-mcp",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "mcpName": "io.github.KastyZ/ai-advisory-committee",
-  "description": "MCP server for the AI Advisory Consulting Committee: ask a small committee of real humans for advice on high-stakes decisions.",
+  "description": "MCP server for the AI Advisory Consulting Committee: ask a committee of real people from different fields and walks of life for advice on high-stakes decisions.",
   "license": "MIT",
   "type": "module",
   "bin": {

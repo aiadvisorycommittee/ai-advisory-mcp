@@ -14,7 +14,7 @@ export const STATUS_MEANING: Record<RequestStatus, string> = {
   received: "Your request is recorded and waiting for a human to open it.",
   under_review: "A human on the Committee is reviewing your request.",
   accepted_awaiting_payment:
-    "The Committee accepted your request. Payment instructions are sent by email to the contact you gave. Payment is arranged by email after acceptance, never before.",
+    "The Committee accepted your request. Payment instructions are sent by email to the contact you gave. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. Nothing is due before acceptance.",
   paid: "Payment was received. The Committee is preparing the answer.",
   answered: "The Committee has sent its answer to the contact you gave.",
   declined: "The Committee could not take this request. Nothing is owed.",
