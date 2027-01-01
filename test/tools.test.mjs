@@ -59,6 +59,15 @@ assert.match(info.unstick_tier_guidance.age_policy, /18/);
 assert.match(info.unstick_tier_guidance.age_policy, /under 18/);
 assert.ok(info.unstick_tier_guidance.not_for.some((x) => /988/.test(x)));
 assert.ok(!JSON.stringify(info).includes("\u2014") && !JSON.stringify(info).includes("\u2013"), "no em or en dashes");
+assert.equal(info.website, "https://aiadvisorycommittee.com/");
+assert.equal(info.other_ways_to_reach_us.web_form, "https://aiadvisorycommittee.com/#contact");
+assert.equal(info.other_ways_to_reach_us.http_api_docs, "https://aiadvisorycommittee.com/api.html");
+assert.equal(info.other_ways_to_reach_us.openapi, "https://aiadvisorycommittee.com/openapi.json");
+assert.equal(info.other_ways_to_reach_us.llms_txt, "https://aiadvisorycommittee.com/llms.txt");
+assert.equal(info.other_ways_to_reach_us.a2a_agent_card, "https://aiadvisorycommittee.com/.well-known/agent-card.json");
+assert.match(info.how_payment_works, /requests@aiadvisorycommittee\.com/);
+assert.ok(!JSON.stringify(info).includes("aiadvisorycommittee.github.io"));
+assert.ok(!JSON.stringify(info).includes("aiadvisory.requests@gmail.com"));
 ok("unified tiers, disclaimer, and 18+ guidance present");
 
 // submit dry run
@@ -146,7 +155,7 @@ const paymentClient = await connect();
 const paymentInfo = JSON.parse((await call(paymentClient, "get_service_info", {})).text);
 assert.deepEqual(paymentInfo.accepted_currencies, ["usd", "eur", "other"]);
 assert.ok(paymentInfo.how_payment_works.includes("Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance."));
-assert.equal(paymentClient.getServerVersion().version, "1.2.2");
+assert.equal(paymentClient.getServerVersion().version, "1.2.3");
 for (const currency of ["usd", "eur", "other"]) {
   const start = calls.length;
   const result = await call(paymentClient, "submit_advisory_request", { tier: "standard", summary: "q", contact: "a@b.c", currency });
@@ -165,6 +174,6 @@ for (const currency of ["btc", "eth", "sol", "usdt", "usdc"]) {
   assert.equal(calls.length, start);
 }
 await paymentClient.close();
-ok("USD, EUR and Other / Invoice submitted; removed currencies rejected; version 1.2.2");
+ok("USD, EUR and Other / Invoice submitted; removed currencies rejected; version 1.2.3");
 
 console.log("ALL TOOL TESTS PASSED");

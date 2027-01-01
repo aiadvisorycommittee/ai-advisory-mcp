@@ -17,7 +17,20 @@ function json(status: number, body: unknown): Response {
   });
 }
 
+async function ensureWebCrypto(): Promise<void> {
+  if (typeof globalThis.crypto !== "undefined") return;
+  // Node.js 18 ESM test runs of this handler do not define globalThis.crypto.
+  const { webcrypto } = await import("node:crypto");
+  Object.defineProperty(globalThis, "crypto", {
+    value: webcrypto,
+    configurable: true,
+    enumerable: false,
+    writable: true,
+  });
+}
+
 export async function handle(request: Request): Promise<Response> {
+  await ensureWebCrypto();
   const url = new URL(request.url);
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
   if (url.pathname === "/health") return json(200, { ok: true, version: VERSION });

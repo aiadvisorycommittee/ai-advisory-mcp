@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import "./ensure-crypto.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { createServer } from "./server.js";
 import { DualEraStdioTransport } from "./dual-stdio.js";

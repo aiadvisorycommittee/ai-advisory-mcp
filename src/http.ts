@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Streamable HTTP entry point (stateless). Run: node build/http.js  (PORT, default 3000).
 // Endpoint: POST /mcp. Health check: GET /health.
+import "./ensure-crypto.js";
 import { createServer as createHttpServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { createServer, VERSION, type ServerOptions } from "./server.js";

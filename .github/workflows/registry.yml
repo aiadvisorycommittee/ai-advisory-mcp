@@ -19,5 +19,8 @@ jobs:
       - name: Install mcp-publisher
         run: |
           curl -L "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      # GitHub OIDC can publish only io.github.* names.
+      # Domain namespace com.aiadvisorycommittee/* needs DNS login after the
+      # apex TXT record is in place. Do not publish from this workflow until then.
       - run: ./mcp-publisher login github-oidc
       - run: ./mcp-publisher publish

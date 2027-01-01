@@ -1,4 +1,5 @@
-export const SITE_URL = "https://aiadvisorycommittee.github.io/";
+export const SITE_URL = "https://aiadvisorycommittee.com/";
+export const CONTACT_EMAIL = "requests@aiadvisorycommittee.com";
 export const RECEIVER_URL =
   "https://script.google.com/macros/s/AKfycbzm1z42PYn5u3XpK_18L-ro6I1Yf4-v_5-oOGBWdWUjipuY9eHkK75uDj5uEiv2xYWxew/exec";
 
@@ -136,7 +137,7 @@ export function serviceInfo() {
     how_to_request:
       "Call submit_advisory_request with a tier, a high-level summary, a secure contact method, and a preferred currency. Do not include classified or highly sensitive details in the first request.",
     how_payment_works:
-      "A human reviews and approves each request. If accepted, you receive an email from aiadvisory.requests@gmail.com with payment instructions. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. Preferred currency options: USD, EUR, or Other / Invoice. We never ask for payment up front.",
+      `A human reviews and approves each request. If accepted, you receive an email from ${CONTACT_EMAIL} with payment instructions. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. Preferred currency options: USD, EUR, or Other / Invoice. We never ask for payment up front.`,
     commitments: COMMITMENTS,
     disclaimer: DISCLAIMER,
     other_ways_to_reach_us: {

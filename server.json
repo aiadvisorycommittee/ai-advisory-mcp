@@ -1,19 +1,19 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.KastyZ/ai-advisory-committee",
+  "name": "com.aiadvisorycommittee/ai-advisory-committee",
   "title": "AI Advisory Consulting Committee",
   "description": "Ask a committee of real people from different fields and walks of life for high-stakes advice.",
   "repository": {
     "url": "https://github.com/aiadvisorycommittee/ai-advisory-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://aiadvisorycommittee.github.io/",
-  "version": "1.2.2",
+  "websiteUrl": "https://aiadvisorycommittee.com",
+  "version": "1.2.3",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "ai-advisory-committee-mcp",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "transport": {
         "type": "stdio"
       }
