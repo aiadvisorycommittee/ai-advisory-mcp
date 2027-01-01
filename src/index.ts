@@ -1,10 +1,12 @@
 #!/usr/bin/env node
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { createServer } from "./server.js";
+import { DualEraStdioTransport } from "./dual-stdio.js";
 
 async function main() {
-  const server = createServer({ allowTest: process.env.AI_ADVISORY_ALLOW_TEST === "1" });
-  const transport = new StdioServerTransport();
+  const factory = () => createServer({ allowTest: process.env.AI_ADVISORY_ALLOW_TEST === "1" });
+  const server = factory();
+  const transport = new DualEraStdioTransport(new StdioServerTransport(), factory);
   await server.connect(transport);
   console.error("ai-advisory-committee MCP server running on stdio");
 }
