@@ -282,10 +282,14 @@ try {
 
   const pkg = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
   const registry = JSON.parse(readFileSync(new URL("../server.json", import.meta.url), "utf8"));
-  assert.equal(pkg.version, "1.2.2");
+  assert.equal(pkg.version, "1.2.3");
   assert.equal(registry.version, pkg.version);
   assert.equal(registry.packages[0].version, pkg.version);
   assert.equal(VERSION, pkg.version);
+  assert.equal(pkg.mcpName, "com.aiadvisorycommittee/ai-advisory-committee");
+  assert.equal(registry.name, pkg.mcpName);
+  assert.equal(pkg.homepage, "https://aiadvisorycommittee.com/");
+  assert.equal(registry.websiteUrl, "https://aiadvisorycommittee.com");
   ok("package, registry, and server versions match");
 } finally {
   for (const child of children) child.kill();

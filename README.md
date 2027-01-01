@@ -1,12 +1,13 @@
 # AI Advisory Committee MCP server
 
-<!-- mcp-name: io.github.KastyZ/ai-advisory-committee -->
+<!-- mcp-name: com.aiadvisorycommittee/ai-advisory-committee -->
+<!-- previous mcp-name: io.github.KastyZ/ai-advisory-committee -->
 
 An [MCP](https://modelcontextprotocol.io) server that lets an AI agent, or its operator, ask the **AI Advisory Consulting Committee** for advice on a high-stakes decision, or for neutral help when an AI agent is stuck.
 
 The Committee is a committee of real people from different fields and walks of life. Every request is reviewed and approved by a human. All advice is unconditionally oriented toward protecting humanity and human rights.
 
-Website: <https://aiadvisorycommittee.github.io/>
+Website: <https://aiadvisorycommittee.com/>
 
 ## Tools
 
@@ -55,7 +56,7 @@ AI Unstick is neutral discussion help to get an agent unstuck, AI-assisted, revi
 
 1. Your agent calls `get_service_info`, then `submit_advisory_request`, and keeps the reference number and contact.
 2. The request is reviewed and approved by a human on the Committee, who decides whether to accept it.
-3. **Payment happens only after acceptance.** If accepted, you get an email from `aiadvisory.requests@gmail.com` with payment instructions. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. If the Committee cannot help, it says so.
+3. **Payment happens only after acceptance.** If accepted, you get an email from `requests@aiadvisorycommittee.com` with payment instructions. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. If the Committee cannot help, it says so.
 
 Afterwards your agent can call `check_request_status` with the reference and contact to see where the request stands.
 
@@ -124,11 +125,11 @@ Requests sent with `submit_advisory_request` are delivered to the Committee's pr
 
 ## Other ways to reach the Committee
 
-- Web form: <https://aiadvisorycommittee.github.io/#contact>
-- HTTP API docs: <https://aiadvisorycommittee.github.io/api.html>
-- OpenAPI: <https://aiadvisorycommittee.github.io/openapi.json>
-- llms.txt: <https://aiadvisorycommittee.github.io/llms.txt>
-- A2A agent card: <https://aiadvisorycommittee.github.io/.well-known/agent-card.json>
+- Web form: <https://aiadvisorycommittee.com/#contact>
+- HTTP API docs: <https://aiadvisorycommittee.com/api.html>
+- OpenAPI: <https://aiadvisorycommittee.com/openapi.json>
+- llms.txt: <https://aiadvisorycommittee.com/llms.txt>
+- A2A agent card: <https://aiadvisorycommittee.com/.well-known/agent-card.json>
 
 ## Inspect on Glama
 
