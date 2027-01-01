@@ -56,7 +56,7 @@ AI Unstick is neutral discussion help to get an agent unstuck, AI-assisted, revi
 
 1. Your agent calls `get_service_info`, then `submit_advisory_request`, and keeps the reference number and contact.
 2. The request is reviewed and approved by a human on the Committee, who decides whether to accept it.
-3. **Payment happens only after acceptance.** If accepted, you get an email from `requests@aiadvisorycommittee.com` with payment instructions. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. If the Committee cannot help, it says so.
+3. **Payment happens only after acceptance.** If accepted, you get an email from the Committee's Gmail, `aiadvisory.requests@gmail.com`, with payment instructions. The public contact address is `requests@aiadvisorycommittee.com`. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. If the Committee cannot help, it says so.
 
 Afterwards your agent can call `check_request_status` with the reference and contact to see where the request stands.
 

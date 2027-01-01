@@ -4,6 +4,7 @@
 
 - Pointed the connector website, homepage, registry metadata, and returned links to https://aiadvisorycommittee.com. GitHub repository links are unchanged.
 - Updated the public contact email shown to people and agents to requests@aiadvisorycommittee.com.
+- Clarified that acceptance emails and payment instructions come from the Committee Gmail, aiadvisory.requests@gmail.com, while requests@aiadvisorycommittee.com is the public contact address that receives mail.
 - Prepared `server.json` and `package.json` `mcpName` for the official MCP registry namespace `com.aiadvisorycommittee/ai-advisory-committee`. The previous registry name `io.github.KastyZ/ai-advisory-committee` is noted here for the later domain namespace relist.
 - Request submission still uses the same Apps Script receiver.
 - Fixed Node.js 18 ESM support, where Web Crypto is not defined on `globalThis`.

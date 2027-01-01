@@ -65,9 +65,9 @@ assert.equal(info.other_ways_to_reach_us.http_api_docs, "https://aiadvisorycommi
 assert.equal(info.other_ways_to_reach_us.openapi, "https://aiadvisorycommittee.com/openapi.json");
 assert.equal(info.other_ways_to_reach_us.llms_txt, "https://aiadvisorycommittee.com/llms.txt");
 assert.equal(info.other_ways_to_reach_us.a2a_agent_card, "https://aiadvisorycommittee.com/.well-known/agent-card.json");
-assert.match(info.how_payment_works, /requests@aiadvisorycommittee\.com/);
+assert.match(info.how_payment_works, /Committee's Gmail, aiadvisory\.requests@gmail\.com/);
+assert.match(info.how_payment_works, /public contact address is requests@aiadvisorycommittee\.com/);
 assert.ok(!JSON.stringify(info).includes("aiadvisorycommittee.github.io"));
-assert.ok(!JSON.stringify(info).includes("aiadvisory.requests@gmail.com"));
 ok("unified tiers, disclaimer, and 18+ guidance present");
 
 // submit dry run
