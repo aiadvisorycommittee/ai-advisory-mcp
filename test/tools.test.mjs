@@ -146,7 +146,7 @@ const paymentClient = await connect();
 const paymentInfo = JSON.parse((await call(paymentClient, "get_service_info", {})).text);
 assert.deepEqual(paymentInfo.accepted_currencies, ["usd", "eur", "other"]);
 assert.ok(paymentInfo.how_payment_works.includes("Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance."));
-assert.equal(paymentClient.getServerVersion().version, "1.2.1");
+assert.equal(paymentClient.getServerVersion().version, "1.2.2");
 for (const currency of ["usd", "eur", "other"]) {
   const start = calls.length;
   const result = await call(paymentClient, "submit_advisory_request", { tier: "standard", summary: "q", contact: "a@b.c", currency });
@@ -165,6 +165,6 @@ for (const currency of ["btc", "eth", "sol", "usdt", "usdc"]) {
   assert.equal(calls.length, start);
 }
 await paymentClient.close();
-ok("USD, EUR and Other / Invoice submitted; removed currencies rejected; version 1.2.1");
+ok("USD, EUR and Other / Invoice submitted; removed currencies rejected; version 1.2.2");
 
 console.log("ALL TOOL TESTS PASSED");

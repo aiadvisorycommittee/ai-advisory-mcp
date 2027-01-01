@@ -1,6 +1,6 @@
 {
   "name": "ai-advisory-committee-mcp",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "mcpName": "io.github.KastyZ/ai-advisory-committee",
   "description": "MCP server for the AI Advisory Consulting Committee: ask a committee of real people from different fields and walks of life for advice on high-stakes decisions.",
   "license": "MIT",
@@ -22,7 +22,7 @@
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', 0o755)\"",
     "start": "node build/index.js",
     "prepare": "npm run build",
-    "test": "node test/smoke.mjs && node test/tools.test.mjs && node test/appsscript.test.mjs && node test/http.test.mjs",
+    "test": "node test/smoke.mjs && node test/tools.test.mjs && node test/appsscript.test.mjs && node test/http.test.mjs && node test/discover.test.mjs",
     "start:http": "node build/http.js"
   },
   "repository": {

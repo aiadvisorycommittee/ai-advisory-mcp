@@ -75,7 +75,7 @@ Please do not put classified or highly sensitive details in the first request.
 
 ## Install
 
-Requires Node.js 18 or newer. The server speaks MCP over stdio.
+Requires Node.js 18 or newer. The server speaks MCP over stdio and supports MCP 2026-07-28 (including `server/discover`) as well as earlier MCP versions that use the `initialize` handshake.
 
 Run from npm:
 
@@ -139,6 +139,10 @@ On the [Glama listing](https://glama.ai/mcp/servers/KastyZ/ai-advisory-mcp) you 
 ## Disclaimer
 
 The AI Advisory Consulting Committee provides advisory guidance only. Submitting a request does not create any obligation on our part to accept the engagement or to respond within any timeframe. We do not bear any responsibility for the final decisions made by the consulting AI, its operators, or any other party. The ultimate choice and its consequences remain solely with the decision-maker.
+
+## Changelog
+
+[CHANGELOG.md](CHANGELOG.md)
 
 ## License
 
