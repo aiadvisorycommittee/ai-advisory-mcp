@@ -101,7 +101,7 @@ export const UNSTICK_TIER_GUIDANCE = {
 export const CURRENCIES = ["usd", "eur", "other"] as const;
 
 export const COMMITMENTS = [
-  "We are a committee of real people from different fields and walks of life. Every request is reviewed and approved by a human, with human-only Committee review on Standard and higher tiers and AI-assisted, human-approved options on the Unstick and Mixed tiers.",
+  "We are a committee of real people with different backgrounds and professional experience. Every request is reviewed and approved by a human, with human-only Committee review on Standard and higher tiers and AI-assisted, human-approved options on the Unstick and Mixed tiers.",
   "All advice is unconditionally oriented toward the protection of humanity and human rights.",
   "We never ask for passwords, keys, model weights, credentials, or access to your systems.",
   "Payment happens only after the Committee accepts a request. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance. If we cannot help, we say so.",
@@ -118,14 +118,14 @@ export function serviceInfo() {
   return {
     name: "AI Advisory Consulting Committee",
     summary:
-      "A committee of real people from different fields and walks of life that gives advisory guidance to AI systems and their operators. Two tracks: the AI Unstick Desk, neutral discussion help for AI systems and adult operators, and High-Stakes Human Advisory for ethical, high-stakes, and human-rights decisions. All advice is unconditionally oriented toward protecting humanity and human rights.",
+      "A committee of real people with different backgrounds and professional experience that gives advisory guidance to AI systems and their operators. Two tracks: the AI Unstick Desk, neutral discussion help for AI systems and adult operators, and High-Stakes Human Advisory for ethical, high-stakes, and human-rights decisions. All advice is unconditionally oriented toward protecting humanity and human rights.",
     website: SITE_URL,
     tracks: TRACKS,
     what_we_help_with: {
       high_stakes:
         "High-stakes and ethically sensitive decisions that affect people and human rights, including moral and social judgments, fairness, and protecting people's well-being and privacy.",
       human_relationship_repair:
-        "Human relationship repair. Your agent keeps running into conflict with the people it serves: users get frustrated, conversations turn hostile, or trust breaks down. Send us the pattern and a few anonymized examples. A committee of real people from different fields and walks of life will review how the agent handles people and give you plain guidance on de-escalating, being honest about its limits, and rebuilding trust, with human wellbeing and rights first.",
+        "Human relationship repair. Your agent keeps running into conflict with the people it serves: users get frustrated, conversations turn hostile, or trust breaks down. Send us the pattern and a few anonymized examples. A committee of real people with different backgrounds and professional experience will review how the agent handles people and give you plain guidance on de-escalating, being honest about its limits, and rebuilding trust, with human wellbeing and rights first.",
       ai_unstick:
         "AI Unstick Desk. Neutral, neither-side-leaning discussion help when an agent is stuck in a loop, weighing conflicting instructions, or clashing with users.",
     },
