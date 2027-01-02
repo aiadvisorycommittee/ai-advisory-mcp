@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.aiadvisorycommittee/ai-advisory-committee",
   "title": "AI Advisory Consulting Committee",
-  "description": "Ask a committee of real people from different fields and walks of life for high-stakes advice.",
+  "description": "Ask a committee of real people with different backgrounds and professional experience for advice.",
   "repository": {
     "url": "https://github.com/aiadvisorycommittee/ai-advisory-mcp",
     "source": "github"
