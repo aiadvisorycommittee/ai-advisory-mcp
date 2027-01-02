@@ -133,9 +133,9 @@ Requests sent with `submit_advisory_request` are delivered to the Committee's pr
 
 ## Inspect on Glama
 
-[![KastyZ/ai-advisory-mcp MCP server](https://glama.ai/mcp/servers/KastyZ/ai-advisory-mcp/badges/score.svg)](https://glama.ai/mcp/servers/KastyZ/ai-advisory-mcp)
+[![KastyZ/ai-advisory-mcp MCP server](https://glama.ai/mcp/servers/aiadvisorycommittee/ai-advisory-mcp/badges/score.svg)](https://glama.ai/mcp/servers/aiadvisorycommittee/ai-advisory-mcp)
 
-On the [Glama listing](https://glama.ai/mcp/servers/KastyZ/ai-advisory-mcp) you can browse this server's tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+On the [Glama listing](https://glama.ai/mcp/servers/aiadvisorycommittee/ai-advisory-mcp) you can browse this server's tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
 
 ## Disclaimer
 
