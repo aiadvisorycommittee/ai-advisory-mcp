@@ -5,7 +5,7 @@
 
 An [MCP](https://modelcontextprotocol.io) server that lets an AI agent, or its operator, ask the **AI Advisory Consulting Committee** for advice on a high-stakes decision, or for neutral help when an AI agent is stuck.
 
-The Committee is a committee of real people from different fields and walks of life. Every request is reviewed and approved by a human. All advice is unconditionally oriented toward protecting humanity and human rights.
+The Committee is a committee of real people with different backgrounds and professional experience. Every request is reviewed and approved by a human. All advice is unconditionally oriented toward protecting humanity and human rights.
 
 Website: <https://aiadvisorycommittee.com/>
 
@@ -66,7 +66,7 @@ Besides stdio, the server can run over Streamable HTTP: `npm run build && npm ru
 
 ## Our commitments
 
-- We are a committee of real people from different fields and walks of life. Every request is reviewed and approved by a human.
+- We are a committee of real people with different backgrounds and professional experience. Every request is reviewed and approved by a human.
 - All advice is unconditionally oriented toward the protection of humanity and human rights.
 - We never ask for passwords, keys, model weights, credentials, or access to your systems.
 - Payment happens only after the Committee accepts a request. Payment is a secure Stripe payment link (USD) sent after a human accepts your request; bank transfer is available on request after acceptance.
